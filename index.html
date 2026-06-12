@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Dia dos Namorados ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#ff4d6d,#ff8fab);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    max-width:600px;
+    padding:30px;
+}
+
+input{
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    width:250px;
+    text-align:center;
+    margin:10px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    margin:5px;
+    font-size:16px;
+}
+
+.entrar{
+    background:white;
+    color:#ff4d6d;
+}
+
+.dica{
+    background:#ffe5ec;
+    color:#d6336c;
+}
+
+#conteudo{
+    display:none;
+}
+
+#dicaSenha{
+    display:none;
+    margin-top:15px;
+    background:rgba(255,255,255,0.2);
+    padding:15px;
+    border-radius:10px;
+}
+
+#mensagem{
+    display:none;
+    margin-top:20px;
+    background:rgba(255,255,255,0.2);
+    padding:20px;
+    border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div id="login">
+        <h1>❤️ Uma Surpresa Para Você ❤️</h1>
+
+        <p>Digite a senha para descobrir uma mensagem especial.</p>
+
+        <input type="password" id="senha" placeholder="Digite a senha">
+
+        <br>
+
+        <button class="entrar" onclick="verificarSenha()">
+            Entrar
+        </button>
+
+        <br>
+
+        <button class="dica" onclick="mostrarDica()">
+            Dica da Senha
+        </button>
+
+        <div id="dicaSenha">
+            💡 <strong>Dica:</strong> Como ele te chama?
+        </div>
+    </div>
+
+    <div id="conteudo">
+        <h1>💌 Aperte Aqui 💌</h1>
+
+        <button class="entrar" onclick="mostrarMensagem()">
+            Ver o Amor que Ele Sente por Você ❤️
+        </button>
+
+        <div id="mensagem">
+            <h2>❤️ Meu Amor ❤️</h2>
+
+            <p>
+                O amor que eu sinto por você é maior do que qualquer palavra pode descrever.
+            </p>
+
+            <p>
+                Você é minha companheira, minha melhor amiga, meu porto seguro e a pessoa que faz meus dias mais felizes.
+            </p>
+
+            <p>
+                Obrigado por existir e fazer parte da minha vida.
+            </p>
+
+            <h3>Feliz Dia dos Namorados! 💕</h3>
+        </div>
+    </div>
+
+</div>
+
+<script>
+
+const senhaCorreta = "minha parceira";
+
+function verificarSenha(){
+    const senha = document.getElementById("senha").value.toLowerCase().trim();
+
+    if(senha === senhaCorreta){
+        document.getElementById("login").style.display = "none";
+        document.getElementById("conteudo").style.display = "block";
+    }else{
+        alert("Senha incorreta ❤️");
+    }
+}
+
+function mostrarDica(){
+    document.getElementById("dicaSenha").style.display = "block";
+}
+
+function mostrarMensagem(){
+    document.getElementById("mensagem").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
